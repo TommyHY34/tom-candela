@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1322" />
+      <stop offset="100%" stop-color="#04060b" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)" />
+  <circle cx="400" cy="210" r="215" fill="#38bdf8" opacity="0.1" />
+  <!-- Connection lines -->
+  <g stroke="#38bdf8" stroke-width="2.5" fill="none" opacity="0.7">
+    <line x1="205" y1="200" x2="320" y2="200" />
+    <path d="M460 200 C515 200 515 120 570 120" />
+    <line x1="460" y1="200" x2="570" y2="200" />
+    <path d="M460 200 C515 200 515 280 570 280" />
+  </g>
+  <!-- Clients -->
+  <rect x="75" y="160" width="130" height="80" rx="12" fill="#0f172a" stroke="#94a3b8" stroke-width="2" />
+  <text x="140" y="198" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700">CLIENTS</text>
+  <text x="140" y="220" text-anchor="middle" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="11" letter-spacing="2">HTTP / HTTPS</text>
+  <!-- Load Balancer -->
+  <rect x="320" y="142" width="140" height="116" rx="16" fill="#0c1c30" stroke="#38bdf8" stroke-width="3" />
+  <text x="390" y="194" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">LOAD</text>
+  <text x="390" y="218" text-anchor="middle" fill="#38bdf8" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700">BALANCER</text>
+  <!-- Backend Nodes -->
+  <g>
+    <rect x="570" y="92" width="145" height="56" rx="10" fill="#0f172a" stroke="#34d399" stroke-width="2" />
+    <circle cx="592" cy="120" r="5" fill="#34d399" />
+    <text x="650" y="125" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600">WEB NODE 01</text>
+  </g>
+  <g>
+    <rect x="570" y="172" width="145" height="56" rx="10" fill="#0f172a" stroke="#34d399" stroke-width="2" />
+    <circle cx="592" cy="200" r="5" fill="#34d399" />
+    <text x="650" y="205" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600">WEB NODE 02</text>
+  </g>
+  <g>
+    <rect x="570" y="252" width="145" height="56" rx="10" fill="#0f172a" stroke="#34d399" stroke-width="2" />
+    <circle cx="592" cy="280" r="5" fill="#34d399" />
+    <text x="650" y="285" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600">WEB NODE 03</text>
+  </g>
+  <text x="400" y="384" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="5">LOAD BALANCING WEB</text>
+  <text x="400" y="420" text-anchor="middle" fill="#34d399" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" letter-spacing="4">RÉPARTITION DE CHARGE · HAUTE DISPONIBILITÉ</text>
+</svg>

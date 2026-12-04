@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <radialGradient id="isoGlow" cx="50%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.42" />
+      <stop offset="45%" stop-color="#065f46" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#04080c" stop-opacity="1" />
+    </radialGradient>
+    <linearGradient id="goldEmerald" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde047" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="shieldFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f2922" />
+      <stop offset="100%" stop-color="#06120f" />
+    </linearGradient>
+    <linearGradient id="badgePill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="#04080c" />
+  <rect width="800" height="500" fill="url(#isoGlow)" />
+  <!-- Subtle architectural grid lines -->
+  <g stroke="#34d399" stroke-opacity="0.08" stroke-width="1">
+    <line x1="0" y1="125" x2="800" y2="125" />
+    <line x1="0" y1="250" x2="800" y2="250" />
+    <line x1="0" y1="375" x2="800" y2="375" />
+    <line x1="200" y1="0" x2="200" y2="500" />
+    <line x1="400" y1="0" x2="400" y2="500" />
+    <line x1="600" y1="0" x2="600" y2="500" />
+  </g>
+  <!-- Prominent luminous certification seal -->
+  <circle cx="400" cy="196" r="136" fill="#10b981" opacity="0.12" />
+  <circle cx="400" cy="196" r="118" fill="none" stroke="url(#goldEmerald)" stroke-width="4.5" stroke-dasharray="10 6" />
+  <circle cx="400" cy="196" r="100" fill="#061511" stroke="#34d399" stroke-width="2.5" />
+  <!-- Central high-contrast gold-bordered shield -->
+  <path d="M400 116 L464 142 V198 C464 240 436 271 400 286 C364 271 336 240 336 198 V142 Z" fill="url(#shieldFill)" stroke="url(#goldEmerald)" stroke-width="5.5" />
+  <path d="M372 200 L392 220 L432 176" fill="none" stroke="#fde047" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Bright certified pill -->
+  <rect x="230" y="316" width="340" height="34" rx="17" fill="url(#badgePill)" />
+  <text x="400" y="338" text-anchor="middle" fill="#02140e" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="800" letter-spacing="3.2">CERTIFICATION OBTENUE</text>
+  <!-- Bold headline -->
+  <text x="400" y="400" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="4">ISO / IEC 27001</text>
+  <text x="400" y="438" text-anchor="middle" fill="#fde047" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="4.5">SMSI · GOUVERNANCE · AXEPTIO</text>
+</svg>
